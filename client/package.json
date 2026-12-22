@@ -47,7 +47,7 @@
   },
   "proxy": "http://localhost:3001",
   "devDependencies": {
-    "@netlify/vite-plugin": "^2.5.4",
+    "@netlify/vite-plugin": "^2.12.9",
     "@typescript-eslint/eslint-plugin": "^8.71.0",
     "@typescript-eslint/parser": "^8.71.0",
     "@vitejs/plugin-react": "^4.7.0",
